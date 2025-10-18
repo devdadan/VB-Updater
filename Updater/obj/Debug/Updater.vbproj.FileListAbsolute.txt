@@ -1,0 +1,9 @@
+D:\VB\Updater\Updater\bin\Debug\Updater.exe
+D:\VB\Updater\Updater\bin\Debug\Updater.pdb
+D:\VB\Updater\Updater\bin\Debug\Updater.xml
+D:\VB\Updater\Updater\obj\Debug\Updater.Resources.resources
+D:\VB\Updater\Updater\obj\Debug\Updater.vbproj.GenerateResource.cache
+D:\VB\Updater\Updater\obj\Debug\Updater.vbproj.CoreCompileInputs.cache
+D:\VB\Updater\Updater\obj\Debug\Updater.exe
+D:\VB\Updater\Updater\obj\Debug\Updater.xml
+D:\VB\Updater\Updater\obj\Debug\Updater.pdb
